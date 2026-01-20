@@ -1,6 +1,6 @@
 using VisitorLib;
 
-namespace DesignPatterns;
+namespace DesignPatterns.Visitor;
 
 public class LoggingVisitor: IShapeVisitor
 {

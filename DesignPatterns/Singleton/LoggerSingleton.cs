@@ -1,4 +1,4 @@
-namespace DesignPatterns;
+namespace DesignPatterns.Singleton;
 
 public class LoggerSingleton
 {

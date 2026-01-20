@@ -1,6 +1,10 @@
 ﻿using DecoratorLib;
 using DesignPatterns;
+using DesignPatterns.Builder;
 using DesignPatterns.Decorator;
+using DesignPatterns.Factory;
+using DesignPatterns.Singleton;
+using DesignPatterns.Visitor;
 using ProxyLib;
 using VisitorLib;
 

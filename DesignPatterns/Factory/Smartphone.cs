@@ -1,4 +1,4 @@
-namespace DesignPatterns;
+namespace DesignPatterns.Factory;
 
 sealed class Smartphone : Product
 {
