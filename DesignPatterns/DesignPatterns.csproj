@@ -7,4 +7,10 @@
         <Nullable>enable</Nullable>
     </PropertyGroup>
 
+    <ItemGroup>
+      <ProjectReference Include="..\DecoratorLib\DecoratorLib.csproj" />
+      <ProjectReference Include="..\ProxyLib\ProxyLib.csproj" />
+      <ProjectReference Include="..\VisitorLib\VisitorLib.csproj" />
+    </ItemGroup>
+
 </Project>

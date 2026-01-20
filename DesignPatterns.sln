@@ -2,6 +2,12 @@
 Microsoft Visual Studio Solution File, Format Version 12.00
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "DesignPatterns", "DesignPatterns\DesignPatterns.csproj", "{97DCCECE-E259-4D62-B8D4-B713C4029578}"
 EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "VisitorLib", "VisitorLib\VisitorLib.csproj", "{148F50F8-70D5-462A-9C1E-F25463EF7BB4}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "DecoratorLib", "DecoratorLib\DecoratorLib.csproj", "{298AAC41-87D0-475E-B97C-4F9389549F3E}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ProxyLib", "ProxyLib\ProxyLib.csproj", "{76B2946E-1252-442D-B995-F46D4B1A3520}"
+EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
 		Debug|Any CPU = Debug|Any CPU
@@ -12,5 +18,17 @@ Global
 		{97DCCECE-E259-4D62-B8D4-B713C4029578}.Debug|Any CPU.Build.0 = Debug|Any CPU
 		{97DCCECE-E259-4D62-B8D4-B713C4029578}.Release|Any CPU.ActiveCfg = Release|Any CPU
 		{97DCCECE-E259-4D62-B8D4-B713C4029578}.Release|Any CPU.Build.0 = Release|Any CPU
+		{148F50F8-70D5-462A-9C1E-F25463EF7BB4}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{148F50F8-70D5-462A-9C1E-F25463EF7BB4}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{148F50F8-70D5-462A-9C1E-F25463EF7BB4}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{148F50F8-70D5-462A-9C1E-F25463EF7BB4}.Release|Any CPU.Build.0 = Release|Any CPU
+		{298AAC41-87D0-475E-B97C-4F9389549F3E}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{298AAC41-87D0-475E-B97C-4F9389549F3E}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{298AAC41-87D0-475E-B97C-4F9389549F3E}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{298AAC41-87D0-475E-B97C-4F9389549F3E}.Release|Any CPU.Build.0 = Release|Any CPU
+		{76B2946E-1252-442D-B995-F46D4B1A3520}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{76B2946E-1252-442D-B995-F46D4B1A3520}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{76B2946E-1252-442D-B995-F46D4B1A3520}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{76B2946E-1252-442D-B995-F46D4B1A3520}.Release|Any CPU.Build.0 = Release|Any CPU
 	EndGlobalSection
 EndGlobal
